@@ -1,8 +1,8 @@
 #include <mwc_stepper.h>
 
-#define EN_PIN 3
-#define DIR_PIN 2
-#define STEP_PIN 5
+#define EN_PIN 3      // enable: tænder/slukker driveren
+#define DIR_PIN 2     // retning
+#define STEP_PIN 5    // pulser, der flytter motoren trin for trin
 
 //triggerpins og endswitches
 #define MIN_PIN 8
